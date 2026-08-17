@@ -1,0 +1,2 @@
+"""Waveform Analyzer data models."""
+
